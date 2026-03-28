@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f8fafc; /* Slate-50 */
+}
+
+/* Modern Classic Heading Refinement */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.02em;
+}
+
+/* Premium Branding & Button Text (Modern Sharpness) */
+.font-black, 
+.font-black.uppercase,
+button, 
+nav a,
+.tracking-tighter,
+.tracking-widest {
+  font-family: 'Outfit', sans-serif !important;
+  letter-spacing: 0.1em;
+}
+
+/* Specialized Hub Typography */
+.studio-card h3 {
+  font-family: 'Outfit', sans-serif; /* Keep product titles modern for clarity */
+  letter-spacing: -0.01em;
+}
+
+.uppercase.tracking-widest {
+  letter-spacing: 0.3em !important;
+}
+
+/* Smooth Transitions for Hub UI */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* High-Contrast Studio Surfaces */
+.studio-card {
+  @apply bg-white border border-slate-100 shadow-xl;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.studio-card:hover {
+  @apply shadow-2xl;
+  transform: translateY(-8px);
+}
+
+/* Electric Depth Effects */
+.shadow-3xl {
+  box-shadow: 0 35px 60px -15px rgba(15, 23, 42, 0.08), 0 0 20px -5px rgba(37, 99, 237, 0.05);
+}
